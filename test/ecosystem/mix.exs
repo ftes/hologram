@@ -23,7 +23,8 @@ defmodule HologramEcosystemTests.MixProject do
        ref: "e3ac31ddbe19cb25432c8f6834c20368c3c1eba4"},
       {:jason, "~> 1.0"},
       {:phoenix, "~> 1.7"},
-      {:playwright, "~> 1.65.0-rc.6", hex: :playwright_ex, only: :test}
+      {:playwright,
+       github: "ftes/playwright_ex", ref: "abd35a1ae9820a0513687132f552790fdb884265", only: :test}
     ]
   end
 
